@@ -490,8 +490,8 @@ launch. It is not built yet and is tracked as roadmap.
 ## Who builds this, and how can they help you?
 
 OIW is designed, built and maintained by Shekib and
-[Kaamchor](https://bekaamchor.com), an AI consultancy whose pitch is *"Let AI do
-the grunt work, so you can run the business."* Kaamchor builds AI agents that
+[Kaamchor](https://bekaamchor.com/?utm_source=github&utm_medium=readme&utm_campaign=oiw), which connects networks, data, AI and the tools people use,
+for any organisation at any budget, with a person keeping the final say. Kaamchor builds AI agents that
 execute workflows, coordinate systems and keep operations moving, which is the
 pattern this workbench demonstrates: evidence-backed extraction, deterministic
 rules, human approval and a full audit trail.
